@@ -717,6 +717,18 @@ These results describe the tested local run and are not a guarantee about future
 \- Automated testing and code quality.
 
 
+## Project Screenshots
+
+### Airflow Pipeline Success
+![Airflow Pipeline Success](screenshots/airflow_pipeline_success.png)
+
+### Airflow DAG Graph
+![Airflow DAG Graph](screenshots/airflow_dag_graph.png)
+
+### MinIO Data Lake
+![MinIO Data Lake](screenshots/minio_data_lake.png)
+
+
 
 ## Future Improvements
 
